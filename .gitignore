@@ -1,0 +1,19 @@
+# Lokale geheimen; deel alleen voorbeelden zonder echte waarden.
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+
+# Editor- en besturingssysteembestanden.
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Lokale afhankelijkheden en gegenereerde bestanden van eventuele scripts.
+node_modules/
+.venv/
+__pycache__/
+*.py[cod]
+*.log
